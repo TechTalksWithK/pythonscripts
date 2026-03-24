@@ -1,0 +1,7 @@
+import os
+
+directory = "C:\Users\kenny\OneDrive\Desktop"
+
+all_files = os.listdir(directory)
+
+print("files found", all_files)
